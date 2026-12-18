@@ -26,7 +26,7 @@ Currently working as **Data & AI Scientist at Stryker**, I'm a Master's student 
 ## Tech Stack
 
 **AI & Data Science:**
-- Python, SQL, Machine Learning
+- Python, Machine Learning
 - Hugging Face, Mistral AI, Llama
 - Big Data, Jupyter, Google Colab
 
